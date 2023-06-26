@@ -4,14 +4,14 @@
 </div>
 
 ## Current list of scripts:
-- [Cutoff](/python-scripts/cutoff.md)
-- [Movie Deletarr](/python-scripts/movie-deletarr.md)
-- [noHL](/python-scripts/nohl.md)
-- [Queinatorr](/python-scripts/queinatorr.md)
-- [Renameinatorr](/python-scripts/renameinatorr.md)
-- [Renamer](/python-scripts/renamer.md)
-- [Unmatched Assets](/python-scripts/unmatched-assets.md)
-- [Upgradinatorr](/python-scripts/upgradinatorr.md)
+- [Cutoff](https://github.com/Drazzilb08/userScripts/wiki/cutoff)
+- [Movie Deletarr](https://github.com/Drazzilb08/userScripts/wiki/movie-deletarr)
+- [noHL](https://github.com/Drazzilb08/userScripts/wiki/nohl)
+- [Queinatorr](https://github.com/Drazzilb08/userScripts/wiki/queinatorr)
+- [Renameinatorr](https://github.com/Drazzilb08/userScripts/wiki/renameinatorr)
+- [Renamer](https://github.com/Drazzilb08/userScripts/wiki/renamer)
+- [Unmatched Assets](https://github.com/Drazzilb08/userScripts/wiki/unmatched-assets)
+- [Upgradinatorr](https://github.com/Drazzilb08/userScripts/wiki/upgradinatorr)
 
 ## Installation
 If you've already clone the repo to your local system you can skip this step. If not, you can clone the repo by running the following command in your terminal:
