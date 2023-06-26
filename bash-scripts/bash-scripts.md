@@ -4,11 +4,11 @@
 </div>
 
 ## Current list of scripts:
-- [Appdata Backup](/bash-scripts/appdata-backup.md)
-- [Folder Backup](/bash-scripts/folder-backup.md)
-- [jDuparr](/bash-scripts/jduparr.md)
-- [noHL](/bash-scripts/nohl.md)
-- [Plex Backup](/bash-scripts/plex-backup.md)
+- [Appdata Backup](https://github.com/Drazzilb08/userScripts/wiki/appdata-backup)
+- [Folder Backup](https://github.com/Drazzilb08/userScripts/wiki/folder-backup)
+- [jDuparr](https://github.com/Drazzilb08/userScripts/wiki/jduparr)
+- [noHL](https://github.com/Drazzilb08/userScripts/wiki/nohl)
+- [Plex Backup](https://github.com/Drazzilb08/userScripts/wiki/plex-backup)
 
 ## Installation
 
