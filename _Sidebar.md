@@ -15,5 +15,5 @@
     - [Renamer](https://github.com/Drazzilb08/userScripts/wiki/renamer)
     - [Unmatched Assets](https://github.com/Drazzilb08/userScripts/wiki/unmatched-assets)
     - [Upgradinatorr](https://github.com/Drazzilb08/userScripts/wiki/upgradinatorr)
-- [Browser Scripts](Browser-Scripts)
+- Browser Scripts
     - [tpdb](https://github.com/Drazzilb08/userScripts/wiki/tpdb)
