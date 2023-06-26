@@ -5,7 +5,10 @@
 </div>
 
 ## Description:
-  This script is designed to backup your Plex appdata directory. It can also send notifications via Discord webhook or Notifiarr.
+This script is designed to backup your Plex appdata directory. It can also send notifications via Discord webhook or Notifiarr.
+
+The plex backup script is a modified version of this script
+https://github.com/rcodehub/unraid-plex-script
 
 ## Example usage:
  1. Open a terminal and navigate to the directory where the script is located.
