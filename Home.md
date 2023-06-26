@@ -26,7 +26,7 @@ This wiki page is for all the user scripts I've written.
 | :------: | ----- | :--------: |
 | | [Bash Scripts](bash-scripts/bash-scripts.md) ||
 | [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-plex/backup-plex.sh) | A script to backup Essential or Full Plex Data | [**`Link`**](bash-scripts/plex-backup.md)
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata | [**`Link`**](bash-scripts/appdata-backup.md)
+| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata | [**`Link`**](bash-scripts/appdata-backup)
 | [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder | [**`Link`**](bash-scripts/backup-folder.md) |
 | [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion | [**`Link`**](bash-scripts/jduparr.md) |
 | [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/misc-scripts/noHL.sh) | A script to notify of non-hardlinked media files | [**`Link`**](bash-scripts/nohl.md) |
