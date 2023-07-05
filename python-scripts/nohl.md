@@ -7,6 +7,8 @@
 ** WARNING**
 > This script can be dangerious to your Tracker/Indexer PLEASE USE WITH CAUTION. There is a safety feature of this script to try to prevent abuse of the Tracker/Indexers but it is not fool proof. Please use with caution.<br>
 
+> Note: I do not personally recommend this script to be ran with Anime. Mainly the way that anime typically has multiple parts to one season.
+
 ## Description
 
 Description: NoHL is a script that will search your media directories for files that are not hardlinked. Once it has found a file that is not hardlinked it will ping Radarr/Sonarr to delete either the Movie for Radarr and Season or Episode for Sonarr. It decides season or episode based upon if the series has completely aired. If all episodes have aired it will delete the season, if not it will delete the episode. Once the file has been deleted it will then search for the file again, if it is still there it will then delete the file and log the file to a file called `nohl.log`.<br>
