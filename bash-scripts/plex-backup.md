@@ -116,3 +116,10 @@ The difference is this script allows for the seperation of an "Essential" back a
 * This means simply the file was being written to at the time of backing up. It is always best practice to have Plex turned off prior to running the script. 
 * Please note that this is a limitation of tar and that if you do run against this, that the archive may not be 100% complete. 
 
+### I'd like to have my full backups start on X day and I'm just starting out how can I achieve this?
+* This is fairly simple to run full Backups say on Sunday every day.
+* Let's say you're just starting out and haven't ran a full backup yet but today is Monday but you want to do a full backup this coming Sunday.
+  1. In the same directory the script is located create a file called `last_plex_backup.tmp`
+  2. Open that file up and put the date that the "last full backup was done." (ideally last Sunday's date) This is going to "Trick" the script to think it has already completed a full backup and start the next backup X days after that. The format you'll need to use is MM/DD/YY = 11/26/23 
+  3. Set the script's config to force a full backup every 7 days and your next backup will be this coming Sunday.
+
