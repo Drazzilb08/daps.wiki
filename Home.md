@@ -52,6 +52,8 @@ cd /path/to/your/scripts/folder
 git clone https://github.com/Drazzilb08/userScripts.git 
 ```
 
+For python scripts you should also look at the python installation [here](https://github.com/Drazzilb08/userScripts/wiki/python-scripts)
+
 ## Usage:
 For usage instructions please see the wiki page for the script you're interested in.
 
