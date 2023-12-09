@@ -29,7 +29,7 @@ python3 -m venv venv
 
 Next you'll need to install the requirements
 ```bash
-cd /path/to/your/scripts/folder/userScripts
+cd /path/to/your/scripts/folder/userScripts/python-scripts/
 source venv/bin/activate
 pip install -r requirements.txt
 ```
@@ -39,12 +39,11 @@ To run any of the scripts you'll need to activate the virtual enviroment you cre
 ```bash
 cd /path/to/your/scripts/folder/userScripts
 source venv/bin/activate
-python3 /path/to/your/scripts/folder/userScripts/<script_name>.py
+python3 /path/to/your/scripts/folder/userScripts/python-scripts/<script_name>.py
 ```
 
 To deactivate the virtual enviroment
 ```bash
-cd /path/to/your/scripts/folder/userScripts
 deactivate
 ```
 
