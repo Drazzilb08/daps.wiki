@@ -90,3 +90,10 @@ So I made this script (based upon [This script](https://github.com/SpartacusIam/
 ### Why don't you just backup Plex with this script?
 Short answer: no reason.<br>
 Long answer: Plex being the way it is has a lot of information that you might not deem necessary to backup but sometimes it would be nice to have. If you use this backup script on a very large Plex instance (such as mines). You'd find your self with script that would take quite some time to finish. This is why I mad a seperate Plex backup that could allow for a more refined approach to backing up Plex. 
+
+### Why am I getting awk: not an option: -I in my console?
+The `-I inplace` option is not supported by all versions of awk. It's a feature of gawk, the GNU implementation of awk. If you're using a different version, you might not have this option available.
+
+If you're using gawk, make sure it's updated to the latest version. If you're not using gawk, you'll need to find a different way to achieve the same result. One common method is to write the output to a temporary file, then move that file to replace the original.
+
+Short solution would be to install `gawk` through your system's package manager and make sure awk is up to date.
