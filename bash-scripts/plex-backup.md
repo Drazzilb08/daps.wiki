@@ -123,3 +123,6 @@ The difference is this script allows for the seperation of an "Essential" back a
   2. Open that file up and put the date that the "last full backup was done." (ideally last Sunday's date) This is going to "Trick" the script to think it has already completed a full backup and start the next backup X days after that. The format you'll need to use is MM/DD/YY = 11/26/23 
   3. Set the script's config to force a full backup every 7 days and your next backup will be this coming Sunday.
 
+### I keep getting No such file or directory for my backups in the logs?
+Chances are you may be using a container/setup that isn't "standard" (LSIO comes to mind) make sure the directory you path for the /path/to/plex/ is the path that will contain `Plug-in Support` as a sub folder such as `/path/to/plex/Library` for LSIO containers.
+
