@@ -29,7 +29,7 @@ python3 -m venv venv
 
 Next you'll need to install the requirements
 ```bash
-cd /path/to/your/scripts/folder/userScripts/python-scripts/
+cd /path/to/your/scripts/folder/userScripts/
 source venv/bin/activate
 pip install -r requirements.txt
 ```
