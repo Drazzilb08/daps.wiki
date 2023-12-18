@@ -31,6 +31,7 @@ Next you'll need to install the requirements
 ```bash
 cd /path/to/your/scripts/folder/userScripts/
 source venv/bin/activate
+cd /path/to/your/scripts/folder/userScripts/python-scripts/
 pip install -r requirements.txt
 ```
 
