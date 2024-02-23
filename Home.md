@@ -41,6 +41,7 @@ The recommended use of the script is to use the docker container provided in the
 ## Installation
 
 Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
+
 ### Docker
 
 [Docker Installation](installation/install_docker.md)
