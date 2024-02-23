@@ -62,7 +62,6 @@ Installation can be done either locally or via docker. The docker installation i
 
 | Script | Description |
 | ------ | ----------- |
-| [**`Appdata Backup`**](config/appdata-backup_config.md) | The configuration file to control how appdata backup is handled (Note: This will eventually be integrated into the main config.yml file) |
 | [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-plex.sh) | A script to backup Essential or Full Plex Data |
 | [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata |
 | [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder |
