@@ -52,6 +52,7 @@ Installation can be done either locally or via docker. The docker installation i
 ## Configuration Files
 
 [Configuration File](config/configuration.md)
+
 [Backup Appdata Configuration File](config/appdata-backup_config.md)
 
 <div align="center">
