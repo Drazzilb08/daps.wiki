@@ -1,10 +1,12 @@
-<div align="center">
+<center>
 
-# Welcome to the userScripts wiki!
-</div>
+# Welcome to the userScripts' wiki
 
-<br>
-<div align="center">
+## Note: While in open beta links to script code
+
+</center>
+
+<center>
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![GitHub issues](https://img.shields.io/github/issues/Drazzilb08/userScripts.svg)](https://github.com/Drazzilb08/userScripts/issues)
@@ -13,52 +15,67 @@
 [![Python](https://img.shields.io/badge/python-3.8-blue.svg)](https://www.python.org/downloads/release/python-380/)
 [![Bash](https://img.shields.io/badge/bash-5.0-green.svg)](https://www.gnu.org/software/bash/)
 
-</div>
+</center>
 
-<div align="center">
+<center>
+
 This wiki page is for all the user scripts I've written.
-</div>
 
+</center>
 
-<div align="center">
+## Special Thanks to
 
-| Script | Description | Wiki page |
-| :------: | ----- | :--------: |
-| | [Bash Scripts](https://github.com/Drazzilb08/userScripts/wiki/bash-scripts) ||
-| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-plex/backup-plex.sh) | A script to backup Essential or Full Plex Data | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/plex-backup)
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/appdata-backup)
-| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/backup-folder) |
-| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/jduparr) |
-| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/bash-scripts/misc-scripts/noHL.sh) | A script to notify of non-hardWikied media files | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/nohl) |
-| | [Python Scripts](https://github.com/Drazzilb08/userScripts/wiki/python-scripts) ||
-| [**`Config`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/config.sample.yml) | Config file for most python scripts listed below | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/config) |
-| [**`Cutoff`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/cutoff.py) | A script to add cut off unmet tags to Radarr | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/cutoff) |
-| [**`Movie Deletarr`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/movie_deletarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/movie-deletarr) |
-| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/nohl.py) | A script to monitor monitor your media directory for non-hardWikied files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/nohlpy) |
-| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific key words and then moving those torrent files to a designated category. Further the script has a functionality to monitor a specific category per qBittorrent applicaiton for torrents that report `MissingFiles` then it will move those torrents to a designated category  | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/queinatorr) |
-| [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/renameinatorr) |
-| [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/renamer) |
-| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and bump that against your media directory to check what posters you're still missing and need to find/request | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/unmatched-asset) |
-| [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/python-scripts/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/upgradinatorr) |
-| | [Browser Scripts](https://github.com/Drazzilb08/userScripts/wiki/browser-scripts) ||
-| [**`addUserScript`**](https://github.com/Drazzilb08/userScripts/blob/master/browser-scripts/tpdb.js) | A script to help reduce the tedium of downloading a lot of posters from TPDB | [**`Wiki`**](https://github.com/Drazzilb08/userScripts/wiki/tpdb) |
+This grouping of scripts was made possible by the following people:
+> [rcodehub's plex-backup-script](https://github.com/rcodehub/unraid-plex-script) <-- backup_plex is heavily based upon this
+> [MM2K Border Replacer](https://github.com/listentofaze/mm2k-border-replacer/tree/main)
+> [Stupifier's gdrive sync](https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858)
+> [Sync Poster Process](https://github.com/MrZablah/SyncPosterProcess) <-- Thank you very much for inspiring me with this
 
-</div>
+## How to use this?
+
+The recommended use of the script is to use the docker container provided in the [Docker Hub](https://hub.docker.com/r/drazzilb08/userscripts) or [GHCR](https://github.com/Drazzilb08/userScripts/pkgs/container/userscripts) and configure it as explained below, but you can also use the script directly.
 
 ## Installation
-Due to the way I've written most of scripts, you'll need to clone the entire repo to your local machine. <br>
-```
-cd /path/to/your/scripts/folder
-git clone https://github.com/Drazzilb08/userScripts.git 
-```
 
-For python scripts you should also look at the python installation [here](https://github.com/Drazzilb08/userScripts/wiki/python-scripts)
+Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
+### Docker
 
-## Usage:
-For usage instructions please see the wiki page for the script you're interested in.
+[Docker Installation](installation/install_docker.md)
+
+### Local
+
+[Local Installation](installation/install_local.md)
+
+## Configuration Files
+
+[Configuration File](config/configuration.md)
+[Backup Appdata Configuration File](config/appdata-backup_config.md)
+
+<center>
+
+## List of scripts
+
+| Script | Description |
+| ------ | ----------- |
+| [**`Appdata Backup`**](config/appdata-backup_config.md) | The configuration file to control how appdata backup is handled (Note: This will eventually be integrated into the main config.yml file) |
+| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-plex.sh) | A script to backup Essential or Full Plex Data |
+| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata |
+| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder |
+| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
+| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/misc-scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
+| [**`Config`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/config.sample.yml) | Config file for most python scripts listed below |
+| [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
+| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
+| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific key words and then moving those torrent files to a designated category. Further the script has a functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles` then it will move those torrents to a designated category (Has known bugs - Still working through them)  |
+| [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
+| [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
+| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and bump that against your media directory to check what posters you're still missing and need to find/request |
+| [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
+| [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
+| [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
+
+</center>
 
 ## Contributing
+
 If you'd like to contribute to the scripts please feel free to submit a pull request. If you have any questions or issues please feel free to open an issue on the repo and I'll do my best to help you out.
-
-
-
