@@ -27,9 +27,9 @@ pip install -r requirements.txt
 
 ## Usage
 
-To run any of the scripts you'll need to activate the virtual environment you created earlier. To do this run the following command in your terminal:
-
 Note: Scripts can be ran individually using main.py <script_name> if ran just as main.py the internal scheduler will take effect. This is recommended if the script will be ran in the background.
+
+To run any of the scripts you'll need to activate the virtual environment you created earlier. To do this run the following command in your terminal:
 
 ```bash
 cd /path/to/your/scripts/folder/userScripts
