@@ -54,7 +54,7 @@ Installation can be done either locally or via docker. The docker installation i
 
 [Configuration File](https://github.com/Drazzilb08/userScripts/wiki/configuration)
 
-[Backup Appdata Configuration File](https://github.com/Drazzilb08/userScripts/wiki/appdata-backup_config)
+[Backup Appdata Configuration File](https://github.com/Drazzilb08/userScripts/wiki/appdata-backup-config)
 
 <div align="center">
 
