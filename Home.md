@@ -44,17 +44,17 @@ Installation can be done either locally or via docker. The docker installation i
 
 ### Docker
 
-[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_docker.md)
+[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/install_docker)
 
 ### Local
 
-[Local Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_local.md)
+[Local Installation](https://github.com/Drazzilb08/userScripts/wiki/install_local)
 
 ## Configuration Files
 
-[Configuration File](https://github.com/Drazzilb08/userScripts/wiki/config/configuration.md)
+[Configuration File](https://github.com/Drazzilb08/userScripts/wiki/configuration)
 
-[Backup Appdata Configuration File](https://github.com/Drazzilb08/userScripts/wiki/config/appdata-backup_config.md)
+[Backup Appdata Configuration File](https://github.com/Drazzilb08/userScripts/wiki/appdata-backup_config)
 
 <div align="center">
 
