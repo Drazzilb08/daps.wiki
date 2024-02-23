@@ -1,12 +1,12 @@
-<center>
+<div align="center">
 
 # Welcome to the userScripts' wiki
 
 ## Note: While in open beta links to script code
 
-</center>
+</div>
 
-<center>
+<div align="center">
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![GitHub issues](https://img.shields.io/github/issues/Drazzilb08/userScripts.svg)](https://github.com/Drazzilb08/userScripts/issues)
@@ -15,13 +15,13 @@
 [![Python](https://img.shields.io/badge/python-3.8-blue.svg)](https://www.python.org/downloads/release/python-380/)
 [![Bash](https://img.shields.io/badge/bash-5.0-green.svg)](https://www.gnu.org/software/bash/)
 
-</center>
+</div>
 
-<center>
+<div align="center">
 
 This wiki page is for all the user scripts I've written.
 
-</center>
+</div>
 
 ## Special Thanks to
 
@@ -54,7 +54,7 @@ Installation can be done either locally or via docker. The docker installation i
 [Configuration File](config/configuration.md)
 [Backup Appdata Configuration File](config/appdata-backup_config.md)
 
-<center>
+<div align="center">
 
 ## List of scripts
 
@@ -77,8 +77,9 @@ Installation can be done either locally or via docker. The docker installation i
 | [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
 | [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
 
-</center>
+</div>
 
 ## Contributing
 
 If you'd like to contribute to the scripts please feel free to submit a pull request. If you have any questions or issues please feel free to open an issue on the repo and I'll do my best to help you out.
+*
