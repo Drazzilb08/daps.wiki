@@ -27,8 +27,11 @@ This wiki page is for all the user scripts I've written.
 
 This grouping of scripts was made possible by the following people:
 > [rcodehub's plex-backup-script](https://github.com/rcodehub/unraid-plex-script) <-- backup_plex is heavily based upon this
+> 
 > [MM2K Border Replacer](https://github.com/listentofaze/mm2k-border-replacer/tree/main)
+> 
 > [Stupifier's gdrive sync](https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858)
+> 
 > [Sync Poster Process](https://github.com/MrZablah/SyncPosterProcess) <-- Thank you very much for inspiring me with this
 
 ## How to use this?
