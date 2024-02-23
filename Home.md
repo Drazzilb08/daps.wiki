@@ -2,8 +2,6 @@
 
 # Welcome to the userScripts' wiki
 
-## Note: While in open beta links to script code
-
 </div>
 
 <div align="center">
@@ -63,8 +61,8 @@ Installation can be done either locally or via docker. The docker installation i
 | Script | Description |
 | ------ | ----------- |
 | [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_plex.sh) | A script to backup Essential or Full Plex Data |
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_appdata/backup-appdata.sh) | A script to backup all docker appdata |
-| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backupfolder/backup-folder.sh) | A script to backup a specified folder |
+| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_appdata/backup_appdata.sh) | A script to backup all docker appdata |
+| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backupfolder/backup_folder.sh) | A script to backup a specified folder |
 | [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/scripts/jduparr) | A script to run jDupes with discord notification of completion |
 | [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
