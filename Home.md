@@ -44,17 +44,17 @@ Installation can be done either locally or via docker. The docker installation i
 
 ### Docker
 
-[Docker Installation](installation/install_docker.md)
+[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_docker.md)
 
 ### Local
 
-[Local Installation](installation/install_local.md)
+[Local Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_local.md)
 
 ## Configuration Files
 
-[Configuration File](config/configuration.md)
+[Configuration File](https://github.com/Drazzilb08/userScripts/wiki/config/configuration.md)
 
-[Backup Appdata Configuration File](config/appdata-backup_config.md)
+[Backup Appdata Configuration File](https://github.com/Drazzilb08/userScripts/wiki/config/appdata-backup_config.md)
 
 <div align="center">
 
@@ -71,6 +71,14 @@ Installation can be done either locally or via docker. The docker installation i
 | [**`Config`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/config.sample.yml) | Config file for most python scripts listed below |
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
 | [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
+
+[]: # FILEPATH: /Users/drazzilb/Documents/GitHub/wiki/userScripts.wiki/Home.md
+
+Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
+
+### Docker
+
+[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_docker)
 | [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific key words and then moving those torrent files to a designated category. Further the script has a functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles` then it will move those torrents to a designated category (Has known bugs - Still working through them)  |
 | [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
 | [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
