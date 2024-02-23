@@ -62,20 +62,20 @@ Installation can be done either locally or via docker. The docker installation i
 
 | Script | Description |
 | ------ | ----------- |
-| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-plex.sh) | A script to backup Essential or Full Plex Data |
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata |
-| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder |
-| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
-| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/master/scripts/misc-scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
-| [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
-| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
-| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
-| [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
-| [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
-| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
-| [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
-| [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
-| [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
+| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-plex.sh) | A script to backup Essential or Full Plex Data |
+| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata |
+| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder |
+| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
+| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/misc-scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
+| [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
+| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
+| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
+| [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
+| [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
+| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
+| [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
+| [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
+| [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
 
 </div>
 
