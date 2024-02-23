@@ -71,16 +71,10 @@ Installation can be done either locally or via docker. The docker installation i
 | [**`Config`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/config.sample.yml) | Config file for most python scripts listed below |
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
 | [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
-
-Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
-
-### Docker
-
-[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/installation/install_docker)
-| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific key words and then moving those torrent files to a designated category. Further the script has a functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles` then it will move those torrents to a designated category (Has known bugs - Still working through them)  |
+| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
 | [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
 | [**`Renamer`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/renamer.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
-| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and bump that against your media directory to check what posters you're still missing and need to find/request |
+| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/unmatched-asset.py) | A script to scan your Plex-Meta-Manager's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
 | [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
 | [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
 | [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
