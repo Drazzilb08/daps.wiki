@@ -72,8 +72,6 @@ Installation can be done either locally or via docker. The docker installation i
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
 | [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/master/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
 
-[]: # FILEPATH: /Users/drazzilb/Documents/GitHub/wiki/userScripts.wiki/Home.md
-
 Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
 
 ### Docker
