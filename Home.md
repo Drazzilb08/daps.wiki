@@ -62,11 +62,11 @@ Installation can be done either locally or via docker. The docker installation i
 
 | Script | Description |
 | ------ | ----------- |
-| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-plex.sh) | A script to backup Essential or Full Plex Data |
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-appdata/backup-appdata.sh) | A script to backup all docker appdata |
-| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup-folder/backup-folder.sh) | A script to backup a specified folder |
-| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/misc-scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
-| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/misc-scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
+| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_plex.sh) | A script to backup Essential or Full Plex Data |
+| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_appdata/backup-appdata.sh) | A script to backup all docker appdata |
+| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backupfolder/backup-folder.sh) | A script to backup a specified folder |
+| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/scripts/jduparr) | A script to run jDupes with discord notification of completion |
+| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
 | [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
 | [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
