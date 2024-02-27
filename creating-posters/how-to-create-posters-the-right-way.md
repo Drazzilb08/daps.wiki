@@ -24,8 +24,14 @@ To be able to count yourself among the very **stars** who actually make Posters 
 * Recommended to use AI Generative Fill features if you need to remove the text from a poster you find on the Internet.
 * ALWAYS save final poster product as `.jpg` (that's `jpg` and NOT `JPG / JPEG`) with highest quality (7 on PS)
 
-??? Proper dimensions "Example - [Click to show/hide]"
-    ![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+<details>
+
+<summary>The correct dimensions and positioning</summary>
+
+### Proper Dimensions
+![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+
+</details>
 
 ## Creating a Poster
 
