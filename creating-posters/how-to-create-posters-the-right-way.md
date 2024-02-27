@@ -48,12 +48,11 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 Finally! You've done all that hard work, followed all the rules and guidelines, and you're now ready to create your very first poster. Which leads to how do you name that beautiful piece of art? Well it depends, like so many things in life ;)
 
-| Category | Scheme | Example |
-
--------------------------------
-| Collection | The exact same name of the collection + `Collection` if not already present | `101 Dalmatians (Animated) Collection.jpg` |
-| Movie | Radarr's filename **minus** IMDB id | `101 Dalmatians (1996).jpg` |
-| TV Show | Sonarr's filename **minus** IMDB id | `The Adventures of Puss in Boots (2015).jpg` |
+| Category  | Scheme      | Example     |
+| --------- | ---------- | ----------- |
+| Collection     | The exact same name of the collection + `Collection` if not already present | `101 Dalmatians (Animated) Collection.jpg` |
+| Movie          | Radarr's filename **minus** IMDB id | `101 Dalmatians (1996).jpg` |
+| TV Show        | Sonarr's filename **minus** IMDB id | `The Adventures of Puss in Boots (2015).jpg` |
 | TV Show Season | Sonarr's filename **minus** IMDB id **PLUS** `- Season X` | `The Adventures of Puss in Boots (2015) - Season 1.jpg` |
 
 ## Tips and Trix
