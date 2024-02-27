@@ -13,19 +13,13 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 ## Guidelines and Rules
 
-<details>
-
-<summary>Do not change **ANY** settings or move **ANYTHING** around. Everything is positioned perfectly to keep a cohesive style everyone needs to adhere to. If you start changing the position or size please do **NOT** share these with anyone else as we only want MM2K Style posters. (Oh but I only moved that text 1 px that way? Well it hurts my eyes when I see that poster so PLEASE keep it to yourself)</summary>
-
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
-
-</details>
+Do not change **ANY** settings or move **ANYTHING** around. Everything is positioned perfectly to keep a cohesive style everyone needs to adhere to. If you start changing the position or size please do **NOT** share these with anyone else as we only want MM2K Style posters. (Oh but I only moved that text 1 px that way? Well it hurts my eyes when I see that poster so PLEASE keep it to yourself)
 
 <details>
 
 <summary>Do not move layers around (every layer is where it is supposed to be, if you think you've found a way to do something better please suggest a change to the `poster.psd` instead so that everyone can verify it before you actually use it)</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Do not change any positions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/do-not-change-any-positions.png)
 
 </details>
 
@@ -33,7 +27,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>Remove **ALL** text from the poster you're using as a background before adding it to your `poster layer` inside `poster.psd`</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Remove all text from posters](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/remove-all-text-from-posters-before.png)
 
 </details>
 
@@ -41,7 +35,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>**ALWAYS** use ALL CAPS when adding text to the poster (unless you're 100% sure of what you're doing, cuz there are exceptions but we'd rather have ALL CAPS then a wrong use of non capitalized text)</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Always use all capitals](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/always-use-all-capitals.png)
 
 </details>
 
@@ -49,7 +43,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>Posters must always be saved with the default White Border. If you want to use a different border, use `border-replacerr`</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Always user default border](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/always-use-default-border.png)
 
 </details>
 
@@ -57,7 +51,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>Make sure the poster background you're using is positioned at `X = 0` `Y = 0` and that it is `1000 px` wide and `1500 px` in height</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Correct properties of a poster](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
 
 </details>
 
@@ -65,7 +59,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>TV Shows should always have all season posters. However it is totally fine to use the same poster background for all seasons and only changing the relevant season number.</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!Always create all season posters](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/all-seasons.png)
 
 </details>
 
@@ -73,7 +67,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>Recommended to use AI Generative Fill features if you need to remove the text from a poster you find on the Internet</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!AI generative tool](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/ai-generative-tool.png)
 
 </details>
 
@@ -81,7 +75,7 @@ To be able to count yourself among the very **stars** who actually make Posters 
 
 <summary>ALWAYS save final poster product as `.jpg` (that's `jpg` and NOT `JPG / JPEG`) with highest quality (7 on PS)</summary>
 
-![!Proper dimensions](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
+![!File settings](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/file-settings.png)
 
 </details>
 
