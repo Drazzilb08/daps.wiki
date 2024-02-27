@@ -56,7 +56,8 @@ Installation can be done either locally or via docker. The docker installation i
 ## Want to create your very own Posters?
 
 We'd love to have your posters added into this ever growing repository of posters! But to be able to get your Google Drive added onto the official list we need you to read, understand and follow the guidelines before making a poster so that your very first work of art actually adheres to the strict quality we expect on MM2K posters. And lets face it, you wouldn't wanna add something you're not proud of either way so lets make it perfect on the very first try!
-[How to Create Posters in MusikMann2000 Style](/creating-posters/how-to-create-posters-the-right-way.md)
+
+[How to Create Posters in MusikMann2000 Style](https://github.com/Drazzilb08/userScripts/wiki/creating-posters/how-to-create-posters-the-right-way.md)
 
 <div align="center">
 
