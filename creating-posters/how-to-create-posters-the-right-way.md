@@ -25,7 +25,7 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 <details>
 
-<summary>Remove **ALL** text from the poster you're using as a background before adding it to your `poster layer` inside `poster.psd`</summary>
+<summary>Remove **ALL** text from the poster you're using as a background before adding it to your poster layer inside poster.psd</summary>
 
 ![!Remove all text from posters](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/remove-all-text-from-posters-before.png)
 
@@ -41,7 +41,7 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 <details>
 
-<summary>Posters must always be saved with the default White Border. If you want to use a different border, use `border-replacerr`</summary>
+<summary>Posters must always be saved with the default White Border. If you want to use a different border, use border-replacerr</summary>
 
 ![!Always user default border](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/always-use-default-border.png)
 
@@ -49,7 +49,7 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 <details>
 
-<summary>Make sure the poster background you're using is positioned at `X = 0` `Y = 0` and that it is `1000 px` wide and `1500 px` in height</summary>
+<summary>Make sure the poster background you're using is positioned at X = 0 Y = 0 and that it is 1000 px wide and 1500 px in height</summary>
 
 ![!Correct properties of a poster](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/properties-showing-dimensions-of-poster.png)
 
@@ -73,7 +73,7 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 <details>
 
-<summary>ALWAYS save final poster product as `.jpg` (that's `jpg` and NOT `JPG / JPEG`) with highest quality (7 on PS)</summary>
+<summary>ALWAYS save final poster product as .jpg (that's jpg and NOT JPG / JPEG) with highest quality (7 on PS)</summary>
 
 ![!File settings](https://github.com/Drazzilb08/userScripts/wiki/images/creating-posters/file-settings.png)
 
