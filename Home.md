@@ -66,9 +66,6 @@ We'd love to have your posters added into this ever growing repository of poster
 
 | Script | Description |
 | ------ | ----------- |
-| [**`Plex Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_plex.sh) | A script to backup Essential or Full Plex Data |
-| [**`Appdata Backup`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_appdata.sh) | A script to backup all docker appdata |
-| [**`Backup Folder`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/backup_folder.sh) | A script to backup a specified folder |
 | [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
 | [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
 | [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
