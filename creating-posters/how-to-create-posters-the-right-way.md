@@ -94,7 +94,7 @@ Finally! You've done all that hard work, followed all the rules and guidelines, 
 
 | Category  | Scheme      | Example     |
 | --------- | ---------- | ----------- |
-| Collection     | The exact same name of the collection + `Collection` if not already present | `101 Dalmatians (Animated) Collection.jpg` |
+| Collection     | The exact same name of the collection in PMM / Plex | `101 Dalmatians (Animated) Collection.jpg` |
 | Movie          | Radarr's filename **minus** IMDB id | `101 Dalmatians (1996).jpg` |
 | TV Show        | Sonarr's filename **minus** IMDB id | `The Adventures of Puss in Boots (2015).jpg` |
 | TV Show Season | Sonarr's filename **minus** IMDB id **PLUS** `- Season X` | `The Adventures of Puss in Boots (2015) - Season 1.jpg` |
@@ -104,3 +104,6 @@ Finally! You've done all that hard work, followed all the rules and guidelines, 
 * Sometimes you need to reposition the image due to it not matching up. For example you have a lot going on at the bottom to mid level then I'd suggest you take out the crop tool, select ratio 2:3 and move the image up so that the actual content is better aligned and then press generate to once again let the AI generate a fill for the empty area at the bottom.
 * One trick I frequently use when posters have a lot wasted space at the top is use generative fill to extend the bottom and then crop the wasted top space out. That way you don't have to crop the sides.
 * When you have a large amount of text in the middle and the AI is not able to generate something nice it is sometimes helpful to try and replace the text in smaller bits to give the AI some help.
+* Looking for season posters and notice TheMovieDB has them? Well get them by opening a show on tmdb -> go to overview -> seasons
+right click on the season poster -> open image in new tab
+Now, the URL will have this `/w130_and_h195_bestv2/` in it. replace it with `original`
