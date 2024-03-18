@@ -1,14 +1,14 @@
 <div align="center">
 
-# Welcome to the userScripts' wiki
+# Welcome to the DAPS' (Drazzilb's Arr PMM Scripts) wiki
 
 </div>
 <div align="center">
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![GitHub issues](https://img.shields.io/github/issues/Drazzilb08/userScripts.svg)](https://github.com/Drazzilb08/userScripts/issues)
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/Drazzilb08/userScripts.svg)](https://github.com/Drazzilb08/userScripts/pulls)
-[![GitHub stars](https://img.shields.io/github/stars/Drazzilb08/userScripts.svg)](https://github.com/Drazzilb08/userScripts/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/Drazzilb08/daps.svg)](https://github.com/Drazzilb08/daps/issues)
+[![GitHub pull requests](https://img.shields.io/github/issues-pr/Drazzilb08/daps.svg)](https://github.com/Drazzilb08/daps/pulls)
+[![GitHub stars](https://img.shields.io/github/stars/Drazzilb08/daps.svg)](https://github.com/Drazzilb08/daps/stargazers)
 [![Python](https://img.shields.io/badge/python-3.8-blue.svg)](https://www.python.org/downloads/release/python-380/)
 [![Bash](https://img.shields.io/badge/bash-5.0-green.svg)](https://www.gnu.org/software/bash/)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate-orange?logo=buy-me-a-coffee)](https://www.buymeacoffee.com/drazzilb08)
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-This wiki page is for all the user scripts I've written.
+This wiki page is for all the scripts I've written.
 
 </div>
 
@@ -34,7 +34,7 @@ This grouping of scripts was made possible by the following people:
 
 ## How to use this?
 
-The recommended use of the script is to use the docker container provided in the [Docker Hub](https://hub.docker.com/r/drazzilb08/userscripts) or [GHCR](https://github.com/Drazzilb08/userScripts/pkgs/container/userscripts) and configure it as explained below, but you can also use the script directly.
+The recommended use of the script is to use the docker container provided in the [Docker Hub](https://hub.docker.com/r/drazzilb08/daps) or [GHCR](https://github.com/Drazzilb08/daps/pkgs/container/daps) and configure it as explained below, but you can also use the script directly.
 
 ## Installation
 
@@ -42,22 +42,22 @@ Installation can be done either locally or via docker. The docker installation i
 
 ### Docker
 
-[Docker Installation](https://github.com/Drazzilb08/userScripts/wiki/install_docker)
+[Docker Installation](https://github.com/Drazzilb08/daps/wiki/install_docker)
 
 ### Local
 
-[Local Installation](https://github.com/Drazzilb08/userScripts/wiki/install_local)
+[Local Installation](https://github.com/Drazzilb08/daps/wiki/install_local)
 
 ## Configuration Files
 
-[Configuration File](https://github.com/Drazzilb08/userScripts/wiki/configuration)
+[Configuration File](https://github.com/Drazzilb08/daps/wiki/configuration)
 
 
 ## Want to create your very own Posters?
 
 We'd love to have your posters added into this ever growing repository of posters! But to be able to get your Google Drive added onto the official list we need you to read, understand and follow the guidelines before making a poster so that your very first work of art actually adheres to the strict quality we expect on MM2K posters. And lets face it, you wouldn't wanna add something you're not proud of either way so lets make it perfect on the very first try!
 
-[How to Create Posters in MusikMann2000 Style](https://github.com/Drazzilb08/userScripts/wiki/how-to-create-posters-the-right-way)
+[How to Create Posters in MusikMann2000 Style](https://github.com/Drazzilb08/daps/wiki/how-to-create-posters-the-right-way)
 
 <div align="center">
 
@@ -65,17 +65,17 @@ We'd love to have your posters added into this ever growing repository of poster
 
 | Script | Description |
 | ------ | ----------- |
-| [**`jDuparr`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
-| [**`nohl bash`**](https://github.com/Drazzilb08/userScripts/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
-| [**`Health Checkarr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
-| [**`noHL`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
-| [**`Queinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
-| [**`Renameinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
-| [**`Poster Renamerr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/poster_renamerr.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
-| [**`Unmatched Assets`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/unmatched_assets.py) | A script to scan your Plex-Meta-Manager's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
-| [**`Upgradinatorr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
-| [**`Sync Gdrive`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
-| [**`Border Replacerr`**](https://github.com/Drazzilb08/userScripts/blob/dev/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
+| [**`jDuparr`**](https://github.com/Drazzilb08/daps/blob/dev/scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
+| [**`nohl bash`**](https://github.com/Drazzilb08/daps/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
+| [**`Health Checkarr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
+| [**`noHL`**](https://github.com/Drazzilb08/daps/blob/dev/modules/nohl.py) | A script to monitor monitor your media directory for non-hard linked files, once a file without a hardWiki is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
+| [**`Queinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
+| [**`Renameinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
+| [**`Poster Renamerr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/poster_renamerr.py) | A script to properly name poster assets downloaded from TPDB's site so that Plex-Meta-Manager can pick them up and update Plex |
+| [**`Unmatched Assets`**](https://github.com/Drazzilb08/daps/blob/dev/modules/unmatched_assets.py) | A script to scan your Plex-Meta-Manager's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
+| [**`Upgradinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
+| [**`Sync Gdrive`**](https://github.com/Drazzilb08/daps/blob/dev/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
+| [**`Border Replacerr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
 
 </div>
 
