@@ -4,7 +4,7 @@
 
 ```bash
 docker run -d \
-  --name=userscripts \
+  --name=daps \
   -e PUID=1000 \
   -e PGID=1000 \
   -e TZ=Europe/London \
@@ -13,7 +13,7 @@ docker run -d \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
   --restart unless-stopped \
-  drazzilb08/userscripts
+  drazzilb08/daps
 ```
 
 ## Docker Compose
@@ -24,9 +24,9 @@ Compatible with docker-compose v2 schemas.
 ---
 version: "2.1"
 services:
-  userscripts:
-    image: drazzilb08/userscripts
-    container_name: userscripts
+  daps:
+    image: drazzilb08/daps
+    container_name: daps
     environment:
       - PUID=1000
       - PGID=1000
@@ -43,7 +43,7 @@ services:
 
 ```bash
 docker run -d \
-  --name=userscripts \
+  --name=daps \
   -e PUID=1000 \
   -e PGID=1000 \
   -e TZ=Europe/London \
@@ -52,7 +52,7 @@ docker run -d \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
   --restart unless-stopped \
-  ghcr.io/drazzilb08/userscripts
+  ghcr.io/drazzilb08/daps
 ```
 
 ## Docker Compose
@@ -63,9 +63,9 @@ Compatible with docker-compose v2 schemas.
 ---
 version: "2.1"
 services:
-  userscripts:
-    image: ghcr.io/drazzilb08/userscripts
-    container_name: userscripts
+  daps:
+    image: ghcr.io/drazzilb08/daps
+    container_name: daps
     environment:
       - PUID=1000
       - PGID=1000
