@@ -92,12 +92,12 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 Finally! You've done all that hard work, followed all the rules and guidelines, and you're now ready to create your very first poster. Which leads to how do you name that beautiful piece of art? Well it depends, like so many things in life ;)
 
-| Category  | Scheme      | Example     |
-| --------- | ---------- | ----------- |
-| Collection     | The exact same name of the collection in PMM / Plex | `101 Dalmatians (Animated) Collection.jpg` |
-| Movie          | Radarr's filename **minus** IMDB id | `101 Dalmatians (1996).jpg` |
-| TV Show        | Sonarr's filename **minus** IMDB id | `The Adventures of Puss in Boots (2015).jpg` |
-| TV Show Season | Sonarr's filename **minus** IMDB id **PLUS** `- Season X` | `The Adventures of Puss in Boots (2015) - Season 1.jpg` |
+These are general guide lines. However, to truly make everything work ensure you're naming things as if they were downloaded from [TPDB](https://theposterdb.com). This is to ensure that poster_renamer's priority system works properly.
+
+If you have questions please feel free to ask, but what is recommended is to simply go to TPDB and download somebody else's work and see how the file is named. Take that name and use that for the name of your file.
+
+In instances where there aren't any downloads available on TPDB the next best would be to actually upload the poster to TPDB (gross I know) and download it and there is your properly named poster.
+
 
 ## Tips and Trix
 
