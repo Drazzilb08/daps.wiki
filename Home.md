@@ -50,8 +50,8 @@ Installation can be done either locally or via docker. The docker installation i
 
 ## Configuration Files
 
-[Configuration File](https://github.com/Drazzilb08/daps/wiki/configuration)
-
+[DAPS Configuration File](https://github.com/Drazzilb08/daps/wiki/configuration)
+[PMM Configuration File](https://github.com/Drazzilb08/daps/wiki/PMM-Configuration-File)
 
 ## Want to create your very own Posters?
 
