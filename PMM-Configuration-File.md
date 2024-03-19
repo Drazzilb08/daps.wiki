@@ -1,5 +1,3 @@
-# PMM Configuration File
-
 So you ran DAPS `sync_gdrive` and `poster_renamerr` and the output is a bunch of posters matched to your setup. You now need to make sure PMM can see that directory and then configure your PMM config.yml so it applies those posters into your Plex libraries.
 
 Below are a few clips of the PMM config.yml file that show the important settings you must pay attention to in order for posters to be correctly applied when PMM runs. This is **NOT** a complete config.yml for PMM.
