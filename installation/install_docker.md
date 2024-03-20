@@ -55,7 +55,7 @@ docker run -d \
   ghcr.io/drazzilb08/daps
 ```
 
-## Docker Compose
+## Docker Compose via GHCR
 
 Compatible with docker-compose v2 schemas.
 
