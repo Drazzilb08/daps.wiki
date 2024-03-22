@@ -526,6 +526,7 @@ Here is the general flow of DAPS process to acquire posters, match and rename th
 3. `border_replacerr` script runs. This is an **optional step**. By default, all posters have a white border - The standard MM2K-style. `border_replacerr` simply changes that border to another color or removes it entirely based upon  your config.
 
 4. The product of this is the `destination_dir:`. You'll want Plex-Meta-Manager to be able to see this directory and call it in the PMM config file as `asset_directory:`.
+
 See [HERE](https://github.com/Drazzilb08/daps/wiki/PMM-Configuration-File) for basic tips for how to get PMM to apply these posters.
 
 See [HERE](https://metamanager.wiki/en/latest/pmm/guides/assets/) for PMM documentation on the PMM asset_directory
