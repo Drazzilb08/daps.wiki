@@ -515,7 +515,9 @@ main:
 
 ## Items of note
 
-### Here is the general flow of DAPS process to acquire posters, match and rename those posters specific to your setup, and then feed them to Plex-Meta-Manager. In order DAPS uses `gdrive_sync` then `poster_renamerr` then `border_replacerr` [optional] to prepare a final output directory which Plex-Meta-Manager calls the `asset_directory:` in the PMM config file.
+### MM2K Style Posters Process
+
+Here is the general flow of DAPS process to acquire posters, match and rename those posters specific to your setup, and then feed them to Plex-Meta-Manager. In order DAPS uses `gdrive_sync` then `poster_renamerr` then `border_replacerr` [optional] to prepare a final output directory which Plex-Meta-Manager calls the `asset_directory:` in the PMM config file.
 
 1. `gdrive_sync` script runs and will download **ALL** posters from each of the gdrive sync id's you have in your config.yml. Use Separate folders for **EACH** gdrive id. The very first sync will take up to couple hours. Be patient.
 
