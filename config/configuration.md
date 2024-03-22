@@ -1,6 +1,6 @@
 # Configuration File
 
-Note: this may be out of date please be sure to look at the config.sample.yml file for the most current version
+Note: this may be out of date please be sure to look at the config.sample.yml file for the most current version. Found [HERE](https://github.com/Drazzilb08/daps/blob/master/config/config.sample.yml)
 
 ```yaml
 # Options:
@@ -43,6 +43,43 @@ schedule:
     backup_folder_2: 
   backup_plex: 
   backup_appdata: 
+  nohl_bash:
+  jduparr:
+
+instances:schedule:
+  # Options:
+  # run - will run a single time per run of main.py (mainly useful for testing with dry_run)
+  # hourly(XX)
+  #   Examples: hourly(00) or hourly(18) - Will perform the action every hour at the specified time
+  # daily(XX:XX) 
+  #  Examples: daily(12:23) or daily(18:15) - Will perform the action every day at the specified time
+  #  Examples: daily(10:18|12:23) - Will perform the action every day at the specified times
+  # weekly(day_of_week@XX:XX)
+  #   Examples: weekly(monday@12:00) or weekly(monday@18:15) - Will perform the action on the specified day of the week at the specified time
+  #   Examples: weekly(monday@12:23)
+  # monthly(day_of_month@XX:XX)
+  #   Examples: monthly(15@12:00) or monthly(15@18:15) - Will perform the action on the specified day of the month at the specified time
+  # cron(<cron_expression>)
+  #   Examples: cron(0 0 * * *) - Will perform the action every day at midnight
+  #   Examples: cron(*/5 * * * *) - Will perform the action every 5 minutes
+  #   Examples: cron(0 */3 * * *) - Will perform the action every 3rd hour
+  #   Please visit https://crontab.guru/ for more information on cron expressions
+  # Note: You cannot use both cron and human readable expressions in the same schedule
+
+  # If using the scripts through crontab or another scheduler, I would not recommend using the schedule w/in the config. 
+  # The schedule is intended for use with Docker. If you want to use the schedule w/in the config, you will need to run the main.py script in the background.
+  # Schedule only supports the following options: hourly, daily, weekly, monthly, all
+  border_replacerr:
+  health_checkarr:
+  labelarr: 
+  nohl:
+  sync_gdrive: 
+  poster_cleanarr:
+  poster_renamerr:
+  queinatorr:
+  renameinatorr:
+  unmatched_assets: 
+  upgradinatorr:
   nohl_bash:
   jduparr:
 
@@ -91,61 +128,60 @@ instances:
       username: 
       password: 
 
-# Bash Scripts
-# This is a collection of BASH scripts that can be run by the script.
-bash_scripts:
-  log_level: info
-  # This script can use the config here, if using this config DO NOT use the plex_backup.conf file
-  backup_plex:
-    source: /path/to/plex/appdata/
-    destination: /path/to/backup/destination/
-    # This is the number of essential backups to keep
-    keep_essential: 5
-    # This is the number of full backups to keep
-    keep_full: 2
-    # This is the number of days to keep the full backups
-    force_full_backup: 7
-    # This is to perform a full backup every time the script is run
-    full_backup: false
-    # This is to compress the backup
-    compress: true
-    dry_run: true
-    # This is to shutdown plex before the backup
-    shutdown_plex: true
-    debug: false
-  # This is not currently used, but will be used in the future (DO NOT USE, however the script can be scheduled), you just need to use the backup_appdata.conf file
-  backup_appdata:
-  backup_folder:
-    backup_folder_1:
-      source: /path/to/source
-      destination: /path/to/destination
-      keep_backups: 5
-      compress: false
-    backup_folder_2:
-      source: 
-      destination: 
-      keep_backup: 12
-      compress: true
+discord:
+  # Discord notifications:
+  # You can use either Notifiarr or Discord's webhook
+  # Notifiarr:
+  # Use Notifiarr Passthrough
+  # Use channel ID so notifiarr knows what channel to send the message to
+  # Discord Webhook:
+  # Use Discord's webhook
+  # Channel ID not used
+  notifiarr_webhook:
+  # Main is used for version notifications 
+  main:
+    discord_webhook: 
+    channel_id:
+  renameinatorr:
+    # Will notify items that have been renamed
+    discord_webhook: 
+    channel_id: 
+  upgradinatorr:
+    # Will notify if an upgrade has been found
+    discord_webhook: 
+    channel_id: 
+  poster_renamerr:
+    # Note: It is recommended for a fresh run to not use a notifications channel, as it will spam the channel with all the matched assets
+    discord_webhook: 
+    channel_id: 
+  nohl:
+    # Will notify if non-hardlinked files are found/searched for
+    discord_webhook: 
+    channel_id: 
+  queinatorr:
+    # Will notify if a torrent/queue item has been handled
+    discord_webhook: 
+    channel_id: 
+  labelarr:
+    # Will notify if a label has been added/removed to a movie or series
+    discord_webhook: 
+    channel_id: 
   nohl_bash:
-    source:
-    include:
-      - 
-      - 
-    exclude:
-      - 
-      - 
+    # Will notify if a non-hardlinked file has been found
+    discord_webhook: 
+    channel_id: 
   jduparr:
-    data_dir: 
+    # Will notify if a duplicate file has been found and relinked
+    discord_webhook: 
+    channel_id: 
 
-# Python Scripts
-
-# THIS SCRIPT SYNCS GDRIVE TO A LOCAL FOLDER. ANYTHING UNIQUE IN THE FOLDER WILL BE DELETED.
-# -> You can use client_id, client_secret, and token to authenticate, or you can use gdrive_sa_location to use a service account.
-# DRAZZILB GDRIVE ID: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z
-# Below are others that have been shared around Discord. If you have your own and would like to share it please contact me.
-# This script is meant to be used in conjunction with Plex-Meta-Manager, however, it can be used on its own.
-# This is a script base of this one: https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858
 sync_gdrive:
+  # THIS SCRIPT SYNCS GDRIVE TO A LOCAL FOLDER. ANYTHING UNIQUE IN THE FOLDER WILL BE DELETED.
+  # -> You can use client_id, client_secret, and token to authenticate, or you can use gdrive_sa_location to use a service account.
+  # DRAZZILB GDRIVE ID: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z
+  # Below are others that have been shared around Discord. If you have your own and would like to share it please contact me.
+  # This script is meant to be used in conjunction with Plex-Meta-Manager, however, it can be used on its own.
+  # This is a script base of this one: https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858
   log_level: info # debug, info, warning, error, critical
   # Client ID for rclone usually ends with .apps.googleusercontent.com
   client_id: asdasds.apps.googleusercontent.com
@@ -160,7 +196,7 @@ sync_gdrive:
   gdrive_sync: # example of multiple gdrive_id's with multiple sync_locations as objects, we have deprecated gdrive_id and sync_location so please use this instead
       # id: The ID of the folder you want to sync from
       # location: Where you want to sync the posters to
-    - id: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z # Drazzib
+    - id: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z # drazzilb
       location: /path/to/location # Where you want to sync the posters to
     - id: 1wrSru-46iIN1iqCl2Cjhj5ofdazPgbsz # dsaq
       location: /path/to/location # Where you want to sync the posters to
@@ -174,89 +210,18 @@ sync_gdrive:
       location: /path/to/location # Where you want to sync the posters to
     - id: 1bBbK_3JeXCy3ElqTwkFHaNoNxYgqtLug # Stupifier
       location: /path/to/location # Where you want to sync the posters to
-      
-
-discord:
-  # Notifiarr uses passthrough integration
-  notifiarr_webhook: 
-  main:
-    # used for version checks and notifications
-    discord_webhook: 
-    # Channel ID only used with notifiarr webhook
-    channel_id: 
-  renameinatorr:
-    discord_webhook: 
-    channel_id: 
-  upgradinatorr:
-    discord_webhook: 
-    channel_id: 
-  # Note: It is recommended for a fresh run to not use a notifications channel, as it will spam the channel with all the matched assets
-  poster_renamerr:
-    discord_webhook: 
-    channel_id: 
-  nohl:
-    discord_webhook: 
-    channel_id: 
-  queinatorr:
-    discord_webhook: 
-    channel_id: 
-  labelarr:
-    discord_webhook: 
-    channel_id: 
-  backup_appdata:
-    discord_webhook: 
-    channel_id: 
-  backup_plex:
-    discord_webhook: 
-    channel_id: 
-  backup_folder:
-    discord_webhook: 
-    channel_id: 
-  nohl_bash:
-    discord_webhook: 
-    channel_id: 
-  jduparr:
-    discord_webhook: 
-    channel_id: 
-
-upgradinatorr:
-  log_level: info
-  dry_run: false
-  instances:
-    radarr_1:
-      count: 3
-      tag_name: checked
-      unattended: true
-    radarr_2:
-      count: 10
-      tag_name: checked
-      unattended: true
-    sonarr_1:
-      count: 1
-      tag_name: checked
-      unattended: true
-    sonarr_anime:
-      count: 1
-      tag_name: checked
-      unattended: true
-    sonarr_3:
-      count: 20
-      tag_name: checked
-      unattended: true
-
-# Warning: With a large library this script can take a while as it wait's for all API calls to finish before moving on to the next instance
-renameinatorr:
-  log_level: info
-  dry_run: false
-  rename_folders: true
-  # Tag name and count are optional, if you don't want to use them leave them blank
-  count: 10
-  tag_name: renamed
-  instances:
-    - radarr_2
-    - sonarr_3
+    - id: 1KnwxzwBUQzQyKF1e24q_wlFqcER9xYHM # Sahara
+      location: /path/to/location # Where you want to sync the posters to
+    - id: 1alseEnUBjH6CjXh77b5L4R-ZDGdtOMFr # Lion City Gaming
+      location: /path/to/location # Where you want to sync the posters to
 
 poster_renamerr:
+  # This script will rename your posters to match Plex-Meta-Manager's naming scheme from TPDB's naming utilizing Radarr/Sonarr as a source.
+  #
+  # NOTE: If you're planning to run border_replacerr and/or sync_posters it will appear that this script has hung. It's simply waiting
+  # for the other scripts to finish. You can monitor progress and/or actions on their respective logs.
+  # Logging for poster_renamer and border_replacerr scripts happens mostly at the end of the run, so you may not see anything until the end.
+  # sync_posters is a bit more verbose as it utilizes the rclone sync command.
   log_level: info
   dry_run: false
   sync_posters: true # <- This will run sync_gdrive before renaming
@@ -271,11 +236,16 @@ poster_renamerr:
   library_names:
     - Movies
     - Anime Movies
+  # The order from lowest to highest priority
+  # The order is 100% personal preference
   source_dirs: 
-    - /path/to/posters/ # <- Lowest priority
-    - /path/to/posters/overrideA
-    - /path/to/posters/overrideB # <- Highest priority
-  destination_dir: /path/to/output/
+    - /path/to/stupifier/posters/ # <- This is the lowest priority
+    - /path/to/dsaq/posters/
+    - /path/to/solen/posters/
+    - /path/to/chrisdc/posters/
+    - /path/to/Quafley/posters/
+    - /path/to/drazzilb/posters/ # <- This is the highest priority
+  destination_dir: /path/to/output/ 
   instances:
     - plex_1
     - radarr_1
@@ -285,6 +255,7 @@ poster_renamerr:
     # - sonarr_3
 
 border_replacerr:
+  # This script replaces the border on the posters or removes the border
   # WARNING: If you have overlays that are carefully position and choose to remove the border around the poster, the overlay
   # will not be in the correct position. This is because the overlay is positioned based on the border width.
   # Colors: https://www.w3schools.com/colors/colors_picker.asp
@@ -331,6 +302,10 @@ border_replacerr:
         - "#D41F3A"
 
 unmatched_assets:
+  # There is a limitation to how this script works with regards to it matching series assets the
+  # main series poster requires seasonal posters to be present. If you have a series that does
+  # not have a seasonal poster then it will not match the series poster. If you don't have a season poster
+  # your series will appear in the movies section.
   log_level: info
   instances:
     - plex_1
@@ -369,8 +344,10 @@ unmatched_assets:
   source_dirs: 
     - /path/to/assets
 
-
 poster_cleanarr:
+  # This script will remove any assets from your plex-meta-manager asset directory that are not being used by your media.
+  # Note: This script will remove things that renamer has put in to the assets directory that do not have a folder in your
+  # Media directory and cause a loop. I wouldn't recommend running this script very often (weekly at most, monthly is probably)
   log_level: info
   dry_run: true
   instances:
@@ -385,11 +362,58 @@ poster_cleanarr:
   ignore_collections:
     - "Random Collection in assets you want to keep"
   # If using poster_renamer with border_replacer, include the tmp folder that border_replacer uses
-  # This will double output in the logs but 
   source_dirs: 
     - /path/to/assets
-  
+
+upgradinatorr:
+  # A script to upgrade Sonarr/Radarr libraries to the keep in line with trash-guides
+  log_level: info
+  dry_run: false
+  instances:
+    radarr_1:
+      count: 3
+      tag_name: checked
+      unattended: true
+    radarr_2:
+      count: 10
+      tag_name: checked
+      unattended: true
+    sonarr_1:
+      count: 1
+      tag_name: checked
+      unattended: true
+    sonarr_anime:
+      count: 1
+      tag_name: checked
+      unattended: true
+    sonarr_3:
+      count: 20
+      tag_name: checked
+      unattended: true
+
+renameinatorr:
+  # This script will rename all series in Sonarr/Radarr to match the naming scheme of the
+  # Naming Convention within Radarr/Sonarr. It will also add a tag to the series so that it can be easily
+  # identified as having been renamed.
+  # 
+  # Warning: With a large library this script can take a while as it wait's for all API calls to finish before moving on to the next instance
+  # Note If you see something along the lines of Unable to move series from '<Insert path/name>'. Try moving files manually: Source and destination can't be the same <insert_path/name>
+  # This is normal and you'll even see this error if you perform the same action the script does manually.
+  log_level: info
+  dry_run: false
+  rename_folders: true
+  # Tag name and count are optional, if you don't want to use them leave them blank
+  # The reason for count and tag is if you want to perform renaming actions in batches or in bulk
+  count: 10
+  tag_name: renamed
+  instances:
+    - radarr_2
+    - sonarr_3
+
 nohl:
+  # This script will find all files that are not hardlinked and will process them in radarr
+  # and sonarr. This is useful for finding files that are not hardlinked and wish to have 100%
+  # hardlinks seeding.
   dry_run: true
   log_level: info
   maximum_searches: 10 # Please keep this number low to avoid bans
@@ -414,6 +438,9 @@ nohl:
       - M*A*S*H
 
 queinatorr:
+  # This script will move torrents from one category to another in qBittorrent based on
+  # the title of the torrent. This is useful for moving torrents from a category that are stuck 
+  # in a queue due to a missing file or not being an upgrade for existing episode file(s).
   log_level: info
   dry_run: true
   days_to_keep: 14 # The number of days to keep in the pre_import_category prior to moving to the post_import_category
@@ -431,8 +458,9 @@ queinatorr:
       pre_import_category: anime
       post_import_category: completed-anime
 
-# Warning: Due to the way that Plex API works, this script can take a while to run with a large library
 labelarr:
+  # A script to sync labels between Plex and Radarr/Sonarr
+  # Warning: Due to the way that Plex API works, this script can take a while to run with a large library
   dry_run: true
   log_level: info
   instances:
@@ -454,6 +482,9 @@ labelarr:
         - kids
 
 health_checkarr:
+  # This script will delete movies and shows from Radarr and Sonarr based on the if they show
+  # up in the health check. This is useful for removing movies and shows that have been removed
+  # from TMDB or TVDB.
   log_level: info
   dry_run: true
   instances:
@@ -461,11 +492,42 @@ health_checkarr:
     - sonarr_1
     - sonarr_anime
 
+bash_scripts:
+  # Bash Scripts
+  # This is a collection of BASH scripts that can be run by the script.
+  log_level: info
+  nohl_bash:
+    source:
+    include:
+      - 
+      - 
+    # Exclude certain movie/series folders from being searched
+    # NOTE: It must be exactly as the folder is listed in your file system
+    exclude:
+      - 
+      - 
+  jduparr:
+    data_dir: 
+
 main:
   log_level: info
 ```
 
 ## Items of note
+
+### Here is the general flow of DAPS process to acquire posters, match and rename those posters specific to your setup, and then feed them to Plex-Meta-Manager. In order DAPS uses `gdrive_sync` then `poster_renamerr` then `border_replacerr` [optional] to prepare a final output directory which Plex-Meta-Manager calls the `asset_directory:` in the PMM config file.
+
+1. `gdrive_sync` script runs and will download **ALL** posters from each of the gdrive sync id's you have in your config.yml. Use Separate folders for **EACH** gdrive id. The very first sync will take up to couple hours. Be patient.
+
+2. `poster_renamerr` script runs. The `source_dirs` for this script are the various `location` paths from `gdrive_sync`. This script analyzes all of the `source_dir`s against your *Arr instances and Plex and then copies and renames all the matching posters into a single `destination_dir`.
+
+3. `border_replacerr` script runs. This is an **optional step**. By default, all posters have a white border - The standard MM2K-style. `border_replacerr` simply changes that border to another color or removes it entirely based upon  your config.
+
+4. The product of this is the `destination_dir:`. You'll want Plex-Meta-Manager to be able to see this directory and call it in the PMM config file as `asset_directory:`.
+See [HERE](https://github.com/Drazzilb08/daps/wiki/PMM-Configuration-File) for basic tips for how to get PMM to apply these posters.
+See [HERE](https://metamanager.wiki/en/latest/pmm/guides/assets/) for PMM documentation on the PMM asset_directory
+
+Special Note: READ the comments for `poster_renamerr` in the config file. All three of these scripts can be ran in sequence using the settings in that section.
 
 ### Discord and Notifiarr
 
