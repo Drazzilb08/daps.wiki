@@ -1,5 +1,3 @@
-### Sync Google Drive
-
 The Sync Google Drive process uses [RClone](https://rclone.org) to sync the posters stored on a contributors Google Drive to your server. This is achieved by the following steps.
 
 1. Get an RClone Client ID and Secret following these [instructions](https://rclone.org/drive/#making-your-own-client-id).
