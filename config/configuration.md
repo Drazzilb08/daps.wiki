@@ -180,7 +180,7 @@ sync_gdrive:
   # -> You can use client_id, client_secret, and token to authenticate, or you can use gdrive_sa_location to use a service account.
   # DRAZZILB GDRIVE ID: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z
   # Below are others that have been shared around Discord. If you have your own and would like to share it please contact me.
-  # This script is meant to be used in conjunction with Plex-Meta-Manager, however, it can be used on its own.
+  # This script is meant to be used in conjunction with kometa, however, it can be used on its own.
   # This is a script base of this one: https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858
   log_level: info # debug, info, warning, error, critical
   # Client ID for rclone usually ends with .apps.googleusercontent.com
@@ -216,7 +216,7 @@ sync_gdrive:
       location: /path/to/location # Where you want to sync the posters to
 
 poster_renamerr:
-  # This script will rename your posters to match Plex-Meta-Manager's naming scheme from TPDB's naming utilizing Radarr/Sonarr as a source.
+  # This script will rename your posters to match kometa's naming scheme from TPDB's naming utilizing Radarr/Sonarr as a source.
   #
   # NOTE: If you're planning to run border_replacerr and/or sync_posters it will appear that this script has hung. It's simply waiting
   # for the other scripts to finish. You can monitor progress and/or actions on their respective logs.
@@ -226,7 +226,7 @@ poster_renamerr:
   dry_run: false
   sync_posters: true # <- This will run sync_gdrive before renaming
   action_type: copy # <- Options: copy, move
-  asset_folders: false # <- This will copy the folder structure of the source_dir to the destination_dir, this MUST be the same as you use in Plex-Meta-Manager
+  asset_folders: false # <- This will copy the folder structure of the source_dir to the destination_dir, this MUST be the same as you use in kometa
   print_only_renames: false # <- This will print the renames to the log, but will not actually rename anything
   # This will integrate border_replacer with poster_renamerr, set this to true if you want to use them at the same time (no need to schedule border_replacer)
   # Note: This will create a tmp dir in your output directory for border_replacer to use and for poster_renamer to have accurate account of what has been added
@@ -345,7 +345,7 @@ unmatched_assets:
     - /path/to/assets
 
 poster_cleanarr:
-  # This script will remove any assets from your plex-meta-manager asset directory that are not being used by your media.
+  # This script will remove any assets from your kometa asset directory that are not being used by your media.
   # Note: This script will remove things that renamer has put in to the assets directory that do not have a folder in your
   # Media directory and cause a loop. I wouldn't recommend running this script very often (weekly at most, monthly is probably)
   log_level: info
@@ -517,7 +517,7 @@ main:
 
 ### MM2K Style Posters Process
 
-Here is the general flow of DAPS process to acquire posters, match and rename those posters specific to your setup, and then feed them to Plex-Meta-Manager. In order DAPS uses `gdrive_sync` then `poster_renamerr` then `border_replacerr` [optional] to prepare a final output directory which Plex-Meta-Manager calls the `asset_directory:` in the PMM config file.
+Here is the general flow of DAPS process to acquire posters, match and rename those posters specific to your setup, and then feed them to kometa. In order DAPS uses `gdrive_sync` then `poster_renamerr` then `border_replacerr` [optional] to prepare a final output directory which kometa calls the `asset_directory:` in the Kometa config file.
 
 1. `gdrive_sync` script runs and will download **ALL** posters from each of the gdrive sync id's you have in your config.yml. Use Separate folders for **EACH** gdrive id. The very first sync will take up to couple hours. Be patient.
 
@@ -525,11 +525,11 @@ Here is the general flow of DAPS process to acquire posters, match and rename th
 
 3. `border_replacerr` script runs. This is an **optional step**. By default, all posters have a white border - The standard MM2K-style. `border_replacerr` simply changes that border to another color or removes it entirely based upon  your config.
 
-4. The product of this is the `destination_dir:`. You'll want Plex-Meta-Manager to be able to see this directory and call it in the PMM config file as `asset_directory:`.
+4. The product of this is the `destination_dir:`. You'll want kometa to be able to see this directory and call it in the Kometa config file as `asset_directory:`.
 
-See [HERE](https://github.com/Drazzilb08/daps/wiki/PMM-Configuration-File) for basic tips for how to get PMM to apply these posters.
+See [HERE](https://github.com/Drazzilb08/daps/wiki/Kometa-Configuration-File) for basic tips for how to get Kometa to apply these posters.
 
-See [HERE](https://metamanager.wiki/en/latest/pmm/guides/assets/) for PMM documentation on the PMM asset_directory
+See [HERE](https://kometa.wiki/en/latest/kometa/guides/assets/) for Kometa documentation on the Kometa asset_directory
 
 Special Note: READ the comments for `poster_renamerr` in the config file. All three of these scripts can be ran in sequence using the settings in that section.
 

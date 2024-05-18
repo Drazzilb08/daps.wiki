@@ -9,7 +9,7 @@ docker run -d \
   -e PGID=1000 \
   -e TZ=Europe/London \
   -v /path/to/config:/config \
-  -v /path/to/plex-meta-manager/assets/:/pmm \
+  -v /path/to/kometa/assets/:/kometa \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
   --restart unless-stopped \
@@ -33,7 +33,7 @@ services:
       - TZ=Europe/London
     volumes:
       - /path/to/config:/config
-      - /path/to/plex-meta-manager/assets/:/pmm
+      - /path/to/kometa/assets/:/kometa
       - /path/to/posters:/posters
       - /path/to/media:/media
     restart: unless-stopped
@@ -48,7 +48,7 @@ docker run -d \
   -e PGID=1000 \
   -e TZ=Europe/London \
   -v /path/to/config:/config \
-  -v /path/to/plex-meta-manager/assets/:/pmm \
+  -v /path/to/kometa/assets/:/kometa \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
   --restart unless-stopped \
@@ -72,7 +72,7 @@ services:
       - TZ=Europe/London
     volumes:
       - /path/to/config:/config
-      - /path/to/plex-meta-manager/assets/:/pmm
+      - /path/to/kometa/assets/:/kometa
       - /path/to/posters:/posters
       - /path/to/media:/media
     restart: unless-stopped
@@ -89,5 +89,5 @@ Container images are configured using parameters passed at runtime (such as thos
 | `-e TZ=America/Monterrey` | specify a timezone to use, see this [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List). |
 |       `-v /config`        | where the config.yml file will be                                                                              |
 |        `-v /posters`         | Path to posters              |
-|       `-v /pmm`           | Path to Plex-Meta-Manager's assets directory                                                                   |                                                                          |
+|       `-v /kometa`           | Path to kometa's assets directory                                                                   |                                                                          |
 |       `-v /media`         | Path to your media directory (used to check for noHL conditions)                                                                          |                                                         |                                                      |
