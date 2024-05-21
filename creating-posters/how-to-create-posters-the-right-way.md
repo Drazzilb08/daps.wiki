@@ -79,6 +79,14 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 </details>
 
+<details>
+
+<summary>Releases that only need one line MUST use the "MIDDLE BOTTOM" layer in the poster.psd template file</summary>
+
+![!Middle bottom](https://github.com/Drazzilb08/daps/wiki/images/creating-posters/middle-bottom.png)
+
+</details>
+
 ## Creating a Poster
 
 1. Find the media you want to add a poster to in Radarr / Sonarr (if it's not a Collection) and copy the filename. Found by navigation to the media and checking the `path` which looks something like this: `/data/media/movies/Accident Man (2018) {imdb-tt6237612}` and in this case the filename is `Accident Man (2018)`
