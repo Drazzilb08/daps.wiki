@@ -17,4 +17,4 @@ If you need to execute a DAPS script from another script or from the terminal, t
 ```
 docker exec -u dockeruser -e HOME=/app daps python3 main.py poster_renamerr
 ```
-This command assumes the container name is "daps" and you want to run the "poster_renamerr" DAPS script.
+This command assumes the container name is "daps" and you want to run the "poster_renamerr" DAPS script. The **only** things that you need to change in this command are the container name if your container name isn't "daps" and the script name you want to run.
