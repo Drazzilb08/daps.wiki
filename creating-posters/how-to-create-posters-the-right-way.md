@@ -6,10 +6,10 @@ So you want to create Posters for your media library in the one and only MusikMa
 
 To be able to count yourself among the very **stars** who actually make Posters for this lovely community you need to follow these guidelines and rules so that we do not start introducing sub par quality and inconsistent posters into the repository which currently contains over **50 000** posters.
 
-* First off, you need to make sure that you're actually using Trash-Guides recommended naming scheme before going any further. This is to make sure that all your posters have the correct file name. So first off, check out [Sonarr naming scheme](https://trash-guides.info/Sonarr/Sonarr-recommended-naming-scheme/) and [Radarr naming scheme](https://trash-guides.info/Radarr/Radarr-recommended-naming-scheme/) and make sure you use the one associated with **Plex** and **standard**.
-* Run daps Renameinatorr by installing [daps](https://github.com/Drazzilb08/daps/wiki#installation) and then running the the script on your **whole** library. This will make sure that your Radarr and Sonarr has the correct filenames which we will use when creating posters later. This may take a very long time depending on your naming scheme being done the right way or not. Whatever you do, do not create a poster before you're sure you have the correct filename or you'll have to redo it when noone can enjoy your hard work due to poster not matching their library.
-* Download the latest [poster.psd](https://github.com/Drazzilb08/daps/wiki/assets/poster.psd).
-* Install Photoshop as it's the best software for the job.
+- First off, you need to make sure that you're actually using Trash-Guides recommended naming scheme before going any further. This is to make sure that all your posters have the correct file name. So first off, check out [Sonarr naming scheme](https://trash-guides.info/Sonarr/Sonarr-recommended-naming-scheme/) and [Radarr naming scheme](https://trash-guides.info/Radarr/Radarr-recommended-naming-scheme/) and make sure you use the one associated with **Plex** and **standard**.
+- Run daps Renameinatorr by installing [daps](https://github.com/Drazzilb08/daps/wiki#installation) and then running the the script on your **whole** library. This will make sure that your Radarr and Sonarr has the correct filenames which we will use when creating posters later. This may take a very long time depending on your naming scheme being done the right way or not. Whatever you do, do not create a poster before you're sure you have the correct filename or you'll have to redo it when noone can enjoy your hard work due to poster not matching their library.
+- Download the latest [poster.psd](https://github.com/Drazzilb08/daps/wiki/assets/poster.psd).
+- Install Photoshop as it's the best software for the job.
 
 ## Guidelines and Rules
 
@@ -91,7 +91,7 @@ Do not change **ANY** settings or move **ANYTHING** around. Everything is positi
 
 1. Find the media you want to add a poster to in Radarr / Sonarr (if it's not a Collection) and copy the filename. Found by navigation to the media and checking the `path` which looks something like this: `/data/media/movies/Accident Man (2018) {imdb-tt6237612}` and in this case the filename is `Accident Man (2018)`
 1. Go find the background media to base your Poster on. For example [The Movie DB](https://www.themoviedb.org/) where you would then search for: `Accident Man` and find **Media** -> **Posters** and download the one you want to use.
-1. Open the newly downloaded background/poster media and remove ALL text using Photoshops AI tool by using the rectangular select tool and placing it above what you want removed and then pressing generate. Generate until you're satisfied with the result. 
+1. Open the newly downloaded background/poster media and remove ALL text using Photoshops AI tool by using the rectangular select tool and placing it above what you want removed and then pressing generate. Generate until you're satisfied with the result.
 1. Once you're happy with your background for the Poster you open up `poster.psd` and select the layer which says poster. Then you drag your newly created background onto Photoshop and it should now be added as a layer under posters.
 1. Time to fill out the necessary text. Use the correct layer group based on the content you're creating. Then **ALWAYS** use the MAIN one and try to add the content as nicely as possible to fit around the main one.
 1. After you're done with this you want to export this poster to your Google Drive folder where you stash all your posters, but before you do PLEASE read through the next part to get the naming right.
@@ -106,12 +106,12 @@ If you have questions please feel free to ask, but what is recommended is to sim
 
 In instances where there aren't any downloads available on TPDB the next best would be to actually upload the poster to TPDB (gross I know) and download it and there is your properly named poster.
 
-
 ## Tips and Trix
 
-* Sometimes you need to reposition the image due to it not matching up. For example you have a lot going on at the bottom to mid level then I'd suggest you take out the crop tool, select ratio 2:3 and move the image up so that the actual content is better aligned and then press generate to once again let the AI generate a fill for the empty area at the bottom.
-* One trick I frequently use when posters have a lot wasted space at the top is use generative fill to extend the bottom and then crop the wasted top space out. That way you don't have to crop the sides.
-* When you have a large amount of text in the middle and the AI is not able to generate something nice it is sometimes helpful to try and replace the text in smaller bits to give the AI some help.
-* Looking for season posters and notice TheMovieDB has them? Well get them by opening a show on tmdb -> go to overview -> seasons
-right click on the season poster -> open image in new tab
-Now, the URL will have this `/w130_and_h195_bestv2/` in it. replace it with `original`
+- Sometimes you need to reposition the image due to it not matching up. For example you have a lot going on at the bottom to mid level then I'd suggest you take out the crop tool, select ratio 2:3 and move the image up so that the actual content is better aligned and then press generate to once again let the AI generate a fill for the empty area at the bottom.
+- One trick I frequently use when posters have a lot wasted space at the top is use generative fill to extend the bottom and then crop the wasted top space out. That way you don't have to crop the sides.
+- When you have a large amount of text in the middle and the AI is not able to generate something nice it is sometimes helpful to try and replace the text in smaller bits to give the AI some help.
+- Looking for season posters and notice TheMovieDB has them? Well get them by opening a show on tmdb -> go to overview -> seasons
+  right click on the season poster -> open image in new tab
+  Now, the URL will have this `/w130_and_h195_bestv2/` in it. replace it with `original`
+- There are free, online web-based photoshop alternatives such as "photopea". If you use Photopea, be sure to enable "local fonts" or the font will not look exactly right.
