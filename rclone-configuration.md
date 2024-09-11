@@ -14,7 +14,7 @@ The Sync Google Drive process uses [RClone](https://rclone.org) to sync the post
 
     ![New Remote](https://github.com/Drazzilb08/daps/assets/26662131/6f9821af-1cd7-4319-97a1-1f716a6dde38)
 
-    - You will be presented with a list of storage options. Enter `18` for Google Drive
+    - You will be presented with a list of storage options. Enter the number corresponding to "Google Drive"
 
     ![Storage Options](https://github.com/Drazzilb08/daps/assets/26662131/4180b9ff-8ec9-4659-9275-43adabe05e47)
 
