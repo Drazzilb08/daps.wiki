@@ -572,7 +572,7 @@ sync_gdrive:
   gdrive_sync: # example of multiple gdrive_id's with multiple sync_locations as objects, we have deprecated gdrive_id and sync_location so please use this instead
       # id: The ID of the folder you want to sync from
       # location: Where you want to sync the posters to
-    - id: 1VeeQ_frBFpp6AZLimaJSSr0Qsrl6Tb7z # Drazzib
+    - id: 1fKRkx4Yine5cqkH411FmShdd-wHRMBIF # Drazzib
       location: /path/to/location # Where you want to sync the posters to
     - id: 1wrSru-46iIN1iqCl2Cjhj5ofdazPgbsz # dsaq
       location: /path/to/location # Where you want to sync the posters to
