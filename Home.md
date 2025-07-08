@@ -1,9 +1,6 @@
 <div align="center">
 
-# Welcome to the DAPS' (Drazzilb's Arr PMM Scripts) wiki
-
-</div>
-<div align="center">
+# Welcome to the DAPS Wiki
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![GitHub issues](https://img.shields.io/github/issues/Drazzilb08/daps.svg)](https://github.com/Drazzilb08/daps/issues)
@@ -14,72 +11,71 @@
 
 </div>
 
-<div align="center">
-
-This wiki page is for all the scripts I've written.
-
-</div>
-
-## Special Thanks to
-
-This grouping of scripts was made possible by the following people:
-> [rcodehub's plex-backup-script](https://github.com/rcodehub/unraid-plex-script) <-- backup_plex is heavily based upon this
-> 
-> [MM2K Border Replacer](https://github.com/listentofaze/mm2k-border-replacer/tree/main)
-> 
-> [Stupifier's gdrive sync](https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858)
-> 
-> [Sync Poster Process](https://github.com/MrZablah/SyncPosterProcess) <-- Thank you very much for inspiring me with this
-
-## How to use this?
-
-The recommended use of the script is to use the docker container provided in the [Docker Hub](https://hub.docker.com/r/drazzilb08/daps) or [GHCR](https://github.com/Drazzilb08/daps/pkgs/container/daps) and configure it as explained below, but you can also use the script directly.
-
-## Installation
-
-Installation can be done either locally or via docker. The docker installation is the recommended method as it's the easiest to maintain and update.
-
-### Docker
-
-[Docker Installation](https://github.com/Drazzilb08/daps/wiki/install_docker)
-
-### Local
-
-[Local Installation](https://github.com/Drazzilb08/daps/wiki/install_local)
-
-## Configuration Files
-
-[DAPS Configuration File](https://github.com/Drazzilb08/daps/wiki/configuration)
-
-[Kometa Configuration File](https://github.com/Drazzilb08/daps/wiki/Kometa-Configuration-File)
-
-## Want to create your very own Posters?
-
-We'd love to have your posters added into this ever growing repository of posters! But to be able to get your Google Drive added onto the official list we need you to read, understand and follow the guidelines before making a poster so that your very first work of art actually adheres to the strict quality we expect on MM2K posters. And lets face it, you wouldn't wanna add something you're not proud of either way so lets make it perfect on the very first try!
-
-[How to Create Posters in MusikMann2000 Style](https://github.com/Drazzilb08/daps/wiki/how-to-create-posters-the-right-way)
+---
 
 <div align="center">
 
-## List of scripts
-
-| Script | Description |
-| ------ | ----------- |
-| [**`jDuparr`**](https://github.com/Drazzilb08/daps/blob/dev/scripts/jduparr.sh) | A script to run jDupes with discord notification of completion |
-| [**`nohl bash`**](https://github.com/Drazzilb08/daps/blob/dev/scripts/nohl_bash.sh) | A script to notify of non-hardlinked media files |
-| [**`Health Checkarr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/health_checkarr.py) | A script to remove movies/series from Radarr/Sonarr if they have been removed from TMDB/TVDB |
-| [**`noHL`**](https://github.com/Drazzilb08/daps/blob/dev/modules/nohl.py) | A script to monitor your media directory for non-hard linked files, once a file without a hardlink is found the script will ping Radarr/Sonarr to delete the season/episode or movie and then have Radarr/Sonarr attempt a redownload |
-| [**`Queinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/queinatorr.py) | A script to monitor Radarr/Sonarr's download queue looking for specific keywords and then moving those torrent files to a designated category. The script also has functionality to monitor a specific category per qBittorrent application for torrents that report `MissingFiles`, and it will move those torrents to a designated category (Has known bugs - Still working through them) |
-| [**`Renameinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/renameinatorr.py) | A script to ensure all media assets are properly named as per Radarr/Sonarr's specifications |
-| [**`Poster Renamerr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/poster_renamerr.py) | A script to properly name poster assets downloaded from TPDB's site so that kometa can pick them up and update Plex |
-| [**`Unmatched Assets`**](https://github.com/Drazzilb08/daps/blob/dev/modules/unmatched_assets.py) | A script to scan your kometa's asset directory and compare it against your media directory to check which posters you're still missing and need to find/request |
-| [**`Upgradinatorr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/upgradinatorr.py) | A script to ensure your media is upgraded as far as you can get it |
-| [**`Sync Gdrive`**](https://github.com/Drazzilb08/daps/blob/dev/modules/sync_gdrive.py) | A script to sync GoogleDrive posters to your local system |
-| [**`Border Replacerr`**](https://github.com/Drazzilb08/daps/blob/dev/modules/border_replacerr.py) | A script to replace the borders of your posters with a custom border color |
+**DAPS** — Drazzilb's Arr/PMM Scripts —  
+A suite of tools for managing your media assets, automation, Kometa workflows, and more.
 
 </div>
 
-## Contributing
+---
 
-If you'd like to contribute to the scripts please feel free to submit a pull request. If you have any questions or issues please feel free to open an issue on the repo and I'll do my best to help you out.
-*
+## ⭐ Special Thanks
+
+This project would not exist without the open source community and insparation from repositories such as:
+
+- [MM2K Border Replacer](https://github.com/listentofaze/mm2k-border-replacer/tree/main)
+- [Stupifier's gdrive sync](https://discord.com/channels/492590071455940612/1124032073557086258/1126226814629576858)
+- [Sync Poster Process](https://github.com/MrZablah/SyncPosterProcess) — inspiration for several asset-handling routines.
+
+---
+
+## 🚀 Getting Started
+
+The **recommended** way to use DAPS is via [Docker](https://github.com/Drazzilb08/daps/wiki/install_docker), but you can also run scripts locally if you prefer.
+
+- **[Docker Installation](https://github.com/Drazzilb08/daps/wiki/install_docker)**
+- **[Local Installation](https://github.com/Drazzilb08/daps/wiki/install_local)**
+
+Once installed, configure DAPS using the [Web UI](http://localhost:8000) or check the [Configuration Guide](https://github.com/Drazzilb08/daps/wiki/configuration) for advanced/edge cases.
+
+---
+
+## 🛠️ Modules
+
+| Script            | Description                                                                                   |
+|-------------------|----------------------------------------------------------------------------------------------|
+| [`poster_renamerr`](https://github.com/Drazzilb08/daps/blob/dev/modules/poster_renamerr.py)   | Rename posters for Kometa/Plex.                            |
+| [`poster_cleanarr`](https://github.com/Drazzilb08/daps/blob/dev/modules/poster_cleanarr.py)   | Cleans up posters that no longer have a media item associated with it.               |
+| [`border_replacerr`](https://github.com/Drazzilb08/daps/blob/dev/modules/border_replacerr.py) | Adds or changes poster borders (theme/holiday/color, etc).                 |
+| [`unmatched_assets`](https://github.com/Drazzilb08/daps/blob/dev/modules/unmatched_assets.py) | Scans for missing posters/assets.                              |
+| [`health_checkarr`](https://github.com/Drazzilb08/daps/blob/dev/modules/health_checkarr.py)   | Removes media from Radarr/Sonarr if deleted from TMDB/TVDB.                |
+| [`labelarr`](https://github.com/Drazzilb08/daps/blob/dev/modules/labelarr.py)                 | Syncs labels/tags from Radarr/Sonarr -> Plex                           |
+| [`upgradinatorr`](https://github.com/Drazzilb08/daps/blob/dev/modules/upgradinatorr.py)       | Triggers an automatic search through Radarr/Sonarr on a regular basis to ensure everything is at maximum CF score           |
+| [`renameinatorr`](https://github.com/Drazzilb08/daps/blob/dev/modules/renameinatorr.py)       | Triggers a rename operation through Radarr/Sonarr                        |
+| [`noHL`](https://github.com/Drazzilb08/daps/blob/dev/modules/nohl.py)                         | Monitors for non-hardlinked files and triggers replacement (if set).         |
+| [`jduparr`](https://github.com/Drazzilb08/daps/blob/dev/scripts/jduparr.sh)                   | Runs jDupes with Discord notifications on completion.                       |
+| [`Sync Gdrive`](https://github.com/Drazzilb08/daps/blob/dev/modules/sync_gdrive.py)           | Syncs Google Drive posters locally.                                         |
+
+---
+
+## 🖼️ Want to Create and Share Your Own Posters?
+
+We love new contributions! If you want your posters included, read the  
+[How to Create Posters in MusikMann2000 Style](https://github.com/Drazzilb08/daps/wiki/how-to-create-posters-the-right-way)  
+guide to ensure quality and compatibility.
+
+---
+
+## 🤝 Contributing
+
+PRs and issues welcome!  
+If you have ideas, bug reports, or want to help, just [open an issue](https://github.com/Drazzilb08/daps/issues) or [submit a pull request](https://github.com/Drazzilb08/daps/pulls).
+
+---
+
+<div align="center" style="font-size:1.15em;">
+Thank you for being part of the DAPS community!  
+</div>

@@ -12,6 +12,7 @@ docker run -d \
   -v /path/to/kometa/assets/:/kometa \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
+  -p 8000:8000 \
   --restart unless-stopped \
   drazzilb08/daps
 ```
@@ -36,6 +37,8 @@ services:
       - /path/to/kometa/assets/:/kometa
       - /path/to/posters:/posters
       - /path/to/media:/media
+    ports:
+      - 8000:8000
     restart: unless-stopped
 ```
 
@@ -51,6 +54,7 @@ docker run -d \
   -v /path/to/kometa/assets/:/kometa \
   -v /path/to/posters:/posters \
   -v /path/to/media:/media \
+  -p 8000:8000 \
   --restart unless-stopped \
   ghcr.io/drazzilb08/daps
 ```
@@ -75,19 +79,21 @@ services:
       - /path/to/kometa/assets/:/kometa
       - /path/to/posters:/posters
       - /path/to/media:/media
+    ports:
+      - 8000:8000
     restart: unless-stopped
 ```
 
 ## Parameters
 
 Container images are configured using parameters passed at runtime (such as those above).
-
-|         Parameter         | Function                                                                                                       |
-|:-------------------------:|----------------------------------------------------------------------------------------------------------------|
-|      `-e PUID=1000`       | for UserID                                                                         |
-|       `-e PGID=1000`        | for GroupID                                                                       |
-| `-e TZ=America/Monterrey` | specify a timezone to use, see this [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List). |
-|       `-v /config`        | where the config.yml file will be                                                                              |
-|        `-v /posters`         | Path to posters              |
-|       `-v /kometa`           | Path to kometa's assets directory                                                                   |                                                                          |
-|       `-v /media`         | Path to your media directory (used to check for noHL conditions)                                                                          |                                                         |                                                      |
+|       Parameter        | Function                                                                                                                                       |
+|:----------------------:|------------------------------------------------------------------------------------------------------------------------------------------------|
+|    `-e PUID=1000`      | User ID the container will run as (ensure it matches your host user's UID for proper file permissions)                                        |
+|    `-e PGID=1000`      | Group ID the container will run as (ensure it matches your host user's GID for proper group permissions)                                     |
+| `-e TZ=America/Monterrey` | Timezone used by the container (see [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List))                                |
+|     `-v /config`       | Path where the `config.yml` and logs will be stored                                                                                            |
+|     `-v /posters`      | Path to your posters folder (source of input/output images)                                                                                    |
+|     `-v /kometa`       | Path to your Kometa assets directory (used to reference collection images)                                                                    |
+|     `-v /media`        | Path to your media library (used for noHL conditions and analysis)                                                                             |
+|    `-p 8000:8000`      | Exposes the DAPS web UI on port `8000` (accessible via `http://<host>:8000`)                                                                  |
